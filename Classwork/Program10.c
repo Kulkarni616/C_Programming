@@ -8,7 +8,7 @@ int main ()
 
     printf("Enter number : \n");
     ret = scanf("%d",&no);
-    
-    printf("Return value is : %d \n",ret);
+	
+	printf("Return value is : %d \n",ret);
     return EXIT_SUCCESS;
 }

@@ -33,8 +33,8 @@
 
 ////////////////////////////////////////////////////////
 //
-// Step 3 : Dedcide the programmming lanuage
-//          We select c Programming
+// Step 3 : Decide the programmming language
+//          We select C Programming
 //
 //////////////////////////////////////////////////////// 
 

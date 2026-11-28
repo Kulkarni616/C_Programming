@@ -23,9 +23,9 @@
     START
       Accept first number as No1
       Accept second number as No2
-      Create the variable as ans to store the result
-      Perfrom the addition and strore in ans
-      Display the result from ans
+      Create the variable as Ans to store the result
+      Perform the addition and store into Ans
+      Display the result from Ans
     STOP   
 */
 //
@@ -33,8 +33,8 @@
 
 ////////////////////////////////////////////////////////
 //
-// Step 3 : Dedcide the programmming lanuage
-//          We select c Programming
+// Step 3 : Decide the programmming lanuage
+//          We select C Programming
 //
 //////////////////////////////////////////////////////// 
 
