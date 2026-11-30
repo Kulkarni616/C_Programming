@@ -5,6 +5,7 @@ java
 *.o
 *.out
 a.out
+*.exe
 
 # Editor/OS junk
 .vscode/
