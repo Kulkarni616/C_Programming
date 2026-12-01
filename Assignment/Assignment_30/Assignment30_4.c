@@ -1,6 +1,21 @@
 #include <stdio.h>
 #include <stdlib.h>
 
+///////////////////////////////////////////////////////////
+//
+// Function Name : Range
+// Input         : Integer Array, Integer,
+//                 Integer, Integer
+// Output        : Void
+// Description   : Accepts an array of integers and a
+//                 range, then displays all elements
+//                 that lie between the specified
+//                 starting and ending points.
+// Date          : 01/12/2026
+// Author        : Snehal Sunil Kulkarni
+//
+///////////////////////////////////////////////////////////
+
 void Range( int Arr[] , int iLength , int iStart , int iEnd)
 {
     int iCnt = 0;

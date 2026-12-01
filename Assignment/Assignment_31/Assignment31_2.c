@@ -1,6 +1,19 @@
 #include <stdio.h>
 #include <stdlib.h>
 
+///////////////////////////////////////////////////////////
+//
+// Function Name : Minimum
+// Input         : Integer Array, Integer
+// Output        : Integer
+// Description   : Accepts an array of integers and
+//                 returns the smallest element
+//                 present in the array.
+// Date          : 01/12/2026
+// Author        : Snehal Sunil Kulkarni
+//
+///////////////////////////////////////////////////////////
+
 int Minimum(int Arr[],int iLength)
 {
     int iCnt = 0 , iSmall = Arr[0];

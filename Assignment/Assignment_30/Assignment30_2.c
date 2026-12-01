@@ -1,6 +1,20 @@
 #include <stdio.h>
 #include <stdlib.h>
 
+///////////////////////////////////////////////////////////
+//
+// Function Name : FirstOcc
+// Input         : Integer Array, Integer, Integer
+// Output        : Integer
+// Description   : Accepts an array of integers and a
+//                 number, then returns the index of
+//                 the first occurrence of that
+//                 number in the array.
+// Date          : 01/12/2026
+// Author        : Snehal Sunil Kulkarni
+//
+///////////////////////////////////////////////////////////
+
 int FirstOcc( int Arr[] , int iLength , int iNo)
 {
     int iCnt = 0;

@@ -1,6 +1,20 @@
 #include <stdio.h>
 #include <stdlib.h>
 
+///////////////////////////////////////////////////////////
+//
+// Function Name : LastOcc
+// Input         : Integer Array, Integer, Integer
+// Output        : Integer
+// Description   : Accepts an array of integers and a
+//                 number, then returns the index of
+//                 the last occurrence of that
+//                 number in the array.
+// Date          : 01/12/2026
+// Author        : Snehal Sunil Kulkarni
+//
+///////////////////////////////////////////////////////////
+
 int LastOcc( int Arr[] , int iLength , int iNo)
 {
     int iCnt = 0;

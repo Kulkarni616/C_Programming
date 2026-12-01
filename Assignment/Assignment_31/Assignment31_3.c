@@ -1,6 +1,20 @@
 #include <stdio.h>
 #include <stdlib.h>
 
+///////////////////////////////////////////////////////////
+//
+// Function Name : Difference
+// Input         : Integer Array, Integer
+// Output        : Integer
+// Description   : Accepts an array of integers and
+//                 returns the difference between
+//                 the largest and smallest element
+//                 present in the array.
+// Date          : 01/12/2026
+// Author        : Snehal Sunil Kulkarni
+//
+///////////////////////////////////////////////////////////
+
 int Difference(int Arr[],int iLength)
 {
     int iCnt = 0 , iSmall = Arr[0] , iLarge = Arr[0] , iDiff = 0;

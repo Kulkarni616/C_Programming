@@ -2,6 +2,20 @@
 #include <stdlib.h>
 #include <stdbool.h>
 
+///////////////////////////////////////////////////////////
+//
+// Function Name : Check
+// Input         : Integer Array, Integer, Integer
+// Output        : BOOL
+// Description   : Accepts an array of integers and a
+//                 number, then checks whether the
+//                 given number is present in the
+//                 array or not.
+// Date          : 01/12/2026
+// Author        : Snehal Sunil Kulkarni
+//
+///////////////////////////////////////////////////////////
+
 #define TRUE  1
 #define FALSE 0
 

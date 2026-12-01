@@ -1,6 +1,19 @@
 #include <stdio.h>
 #include <stdlib.h>
 
+///////////////////////////////////////////////////////////
+//
+// Function Name : CountEven
+// Input         : Integer Array, Integer
+// Output        : Integer
+// Description   : Accepts an array of integers and
+//                 returns the count of even elements
+//                 present in the array.
+// Date          : 01/12/2026
+// Author        : Snehal Sunil Kulkarni
+//
+///////////////////////////////////////////////////////////
+
 int CountEven( int Arr[],int iLength)
 { 
     int iCnt = 0 , i , iCountEven = 0;

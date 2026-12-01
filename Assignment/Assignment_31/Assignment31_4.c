@@ -1,6 +1,19 @@
 #include <stdio.h>
 #include <stdlib.h>
 
+///////////////////////////////////////////////////////////
+//
+// Function Name : Digits
+// Input         : Integer Array, Integer
+// Output        : Void
+// Description   : Accepts an array of integers and
+//                 displays all elements whose
+//                 digit count is exactly three.
+// Date          : 01/12/2026
+// Author        : Snehal Sunil Kulkarni
+//
+///////////////////////////////////////////////////////////
+
 void Digits(int Arr[],int iLength)
 {
     int iCnt = 0 ;

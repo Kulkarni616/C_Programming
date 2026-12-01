@@ -1,6 +1,19 @@
 #include <stdio.h>
 #include <stdlib.h>
 
+///////////////////////////////////////////////////////////
+//
+// Function Name : Frequency
+// Input         : Integer Array, Integer
+// Output        : Integer
+// Description   : Accepts an array of integers and
+//                 returns the frequency of 11 in
+//                 the array.
+// Date          : 01/12/2026
+// Author        : Snehal Sunil Kulkarni
+//
+///////////////////////////////////////////////////////////
+
 int Frequency( int Arr[],int iLength)
 { 
     int iCnt = 0 , i , iCount = 0 ;

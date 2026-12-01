@@ -1,6 +1,20 @@
 #include <stdio.h>
 #include <stdlib.h>
 
+///////////////////////////////////////////////////////////
+//
+// Function Name : Difference
+// Input         : Integer Array, Integer
+// Output        : Integer
+// Description   : Accepts an array of integers and
+//                 returns the difference between the
+//                 summation of even elements and
+//                 summation of odd elements.
+// Date          : 01/12/2026
+// Author        : Snehal Sunil Kulkarni
+//
+///////////////////////////////////////////////////////////
+
 int Difference( int Arr[],int iLength)
 { 
     int iCnt = 0 , iEven = 0 , iOdd = 0 , iDiff = 0;

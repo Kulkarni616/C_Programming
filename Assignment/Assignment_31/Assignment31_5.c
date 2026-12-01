@@ -1,6 +1,19 @@
 #include <stdio.h>
 #include <stdlib.h>
 
+///////////////////////////////////////////////////////////
+//
+// Function Name : DigitsSum
+// Input         : Integer Array, Integer
+// Output        : Void
+// Description   : Accepts an array of integers and
+//                 displays the sum of digits of
+//                 each element from the array.
+// Date          : 01/12/2026
+// Author        : Snehal Sunil Kulkarni
+//
+///////////////////////////////////////////////////////////
+
 void DigitsSum(int Arr[],int iLength)
 {
     int iCnt = 0 ;

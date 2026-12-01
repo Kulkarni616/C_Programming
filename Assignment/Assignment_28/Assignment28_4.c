@@ -1,6 +1,19 @@
 #include <stdio.h>
 #include <stdlib.h>
 
+///////////////////////////////////////////////////////////
+//
+// Function Name : Display
+// Input         : Integer Array, Integer
+// Output        : Void
+// Description   : Accepts an array of integers and
+//                 displays all elements which are
+//                 divisible by both 5 and 3.
+// Date          : 01/12/2026
+// Author        : Snehal Sunil Kulkarni
+//
+///////////////////////////////////////////////////////////
+
 void Display( int Arr[],int iLength)
 { 
     int iCnt = 0 ;
