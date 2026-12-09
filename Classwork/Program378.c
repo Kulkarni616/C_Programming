@@ -2,20 +2,22 @@
 #include <stdlib.h>
 #include <stdbool.h>
 
-int Minimum( int Arr[] , int iLength )
+int Maximum( int Arr[] , int iLength )
 {
-   int iCnt = 0 ,iMini = Arr[0];
+   int iCnt = 0 ,iMax = 0;
+
+   iMax = 0 ; //Issue
    
    for( iCnt = 0 ; iCnt < iLength ; iCnt++)
    {
-      if(Arr[iCnt] < iMini)
+      if(Arr[iCnt] > iMax)
       {
-         iMini = Arr[iCnt];
+         iMax = Arr[iCnt];
       }
 
    }
 
-   return iMini;
+   return iMax;
 
 }
 
@@ -44,9 +46,9 @@ int main()
       scanf("%d",&ptr[iCnt]); 
    }
    
-   iRet = Minimum(ptr,iSize);
+   iRet = Maximum(ptr,iSize);
 
-   printf("Minimum elements is : %d\n", iRet);
+   printf("Maximum elements is : %d\n", iRet);
    
    //function call
    free(ptr);
