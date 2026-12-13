@@ -1,6 +1,20 @@
 #include <stdio.h>
 #include <stdlib.h>
 
+///////////////////////////////////////////////////////////
+//
+// Function Name : Small
+// Input         : String
+// Output        : Integer
+// Description   : Accepts a string and returns
+//                 the count of lowercase
+//                 characters present in the
+//                 string using recursion.
+// Date          : 13/12/2026
+// Author        : Snehal Sunil Kulkarni
+//
+///////////////////////////////////////////////////////////
+
 int Small(char *str)
 {  
     static int iCount = 0;

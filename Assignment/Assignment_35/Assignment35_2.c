@@ -1,6 +1,19 @@
 #include <stdio.h>
 #include <stdlib.h>
 
+///////////////////////////////////////////////////////////
+//
+// Function Name : Max
+// Input         : Integer
+// Output        : Integer
+// Description   : Accepts a number and returns
+//                 the largest digit from the
+//                 number using recursion.
+// Date          : 13/12/2026
+// Author        : Snehal Sunil Kulkarni
+//
+///////////////////////////////////////////////////////////
+
 int Max ( int iNo)
 {
     static int iMax = 0;

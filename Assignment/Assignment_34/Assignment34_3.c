@@ -1,6 +1,19 @@
 #include <stdio.h>
 #include <stdlib.h>
 
+///////////////////////////////////////////////////////////
+//
+// Function Name : Strlen
+// Input         : String
+// Output        : Integer
+// Description   : Accepts a string and returns
+//                 the length of the string
+//                 using recursion.
+// Date          : 13/12/2026
+// Author        : Snehal Sunil Kulkarni
+//
+///////////////////////////////////////////////////////////
+
 int Strlen(char *str)
 {
     static int iCount = 0;

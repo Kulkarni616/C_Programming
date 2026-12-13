@@ -1,6 +1,19 @@
 #include <stdio.h>
 #include <stdlib.h>
 
+///////////////////////////////////////////////////////////
+//
+// Function Name : Small
+// Input         : Integer
+// Output        : Integer
+// Description   : Accepts a number and returns
+//                 the smallest digit from the
+//                 number using recursion.
+// Date          : 13/12/2026
+// Author        : Snehal Sunil Kulkarni
+//
+///////////////////////////////////////////////////////////
+
 int Small ( int iNo)
 {
     static int iSmall = 9;

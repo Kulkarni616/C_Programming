@@ -1,6 +1,19 @@
 #include <stdio.h>
 #include <stdlib.h>
 
+///////////////////////////////////////////////////////////
+//
+// Function Name : Display
+// Input         : Integer
+// Output        : Void
+// Description   : Accepts a number and displays
+//                 uppercase alphabets starting
+//                 from A using recursion.
+// Date          : 13/12/2026
+// Author        : Snehal Sunil Kulkarni
+//
+///////////////////////////////////////////////////////////
+
 void Display( int iNo)
 {
     static char ch = 'A';

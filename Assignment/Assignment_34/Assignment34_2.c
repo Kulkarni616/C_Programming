@@ -1,6 +1,19 @@
 #include <stdio.h>
 #include <stdlib.h>
 
+///////////////////////////////////////////////////////////
+//
+// Function Name : Sum
+// Input         : Integer
+// Output        : Integer
+// Description   : Accepts a number and returns
+//                 the summation of its digits
+//                 using recursion.
+// Date          : 13/12/2026
+// Author        : Snehal Sunil Kulkarni
+//
+///////////////////////////////////////////////////////////
+
 int Sum(int iNo)
 {
     static int iSum = 0;
